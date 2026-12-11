@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.pilatloeuf.fr/</loc>
     <lastmod>2026-11-04</lastmod>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.pilatloeuf.fr/oeufs.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.pilatloeuf.fr/img/eleveur.webp</image:loc></image:image>
@@ -19,6 +19,13 @@
     <image:image><image:loc>https://www.pilatloeuf.fr/img/tri-oeufs.webp</image:loc></image:image>
     <image:image><image:loc>https://www.pilatloeuf.fr/img/marche-bles-dor.webp</image:loc></image:image>
     <image:image><image:loc>https://www.pilatloeuf.fr/img/marche-oeufs.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.pilatloeuf.fr/img/batiment.webp</video:thumbnail_loc>
+      <video:title>Reportage Radio ICI : l'élevage en musique, un bénéfice pour les poules</video:title>
+      <video:description>Petit reportage de Radio ICI sur l'élevage Pilat l'Oeuf à Véranne : la musique dans le bâtiment, un bénéfice pour les poules pondeuses.</video:description>
+      <video:content_loc>https://www.pilatloeuf.fr/img/video/elevage%20en%20music.mp4</video:content_loc>
+      <video:duration>63</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://www.pilatloeuf.fr/gite.html</loc>
